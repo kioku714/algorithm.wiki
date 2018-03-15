@@ -97,8 +97,23 @@ n개의 노드가 있을 때 최악의 경우 한 쪽 방향으로만 연결될 
 > 이진트리 - 모든 노드가 최대 두 개의 자식 노드를 가지는 트리 자료 구조
 
 ## 9. 배열 크기 확장
-<s>O(n)</s> O(n^2)
+<s>O(n)</s> copyArray 실행과 동시에 appendToNew를 실행하므로 O(n^2)
 ```
+int[] copyArray(int[] array) {
+    int[] copy = new int[0];
+    for (int value : array) {
+        copy = appendToNew(copy, value);
+    }
+    return copy;
+}
+int[] appendToNew(int[] array, int value) {
+    int[] bigger = new int[array.length + 1];
+    for (int i = 0 ; i < array.length; i++) {
+        bigger[i] = array[i];
+    }
+    bigger[bigger.length - 1] = value
+    return bigger;
+}
 ```
 
 ## 10. 숫자의 각 자릿수의 합
