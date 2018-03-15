@@ -115,7 +115,7 @@ int sumDigits(int n) {
 ```
 
 ## 11. [길이가 k인 모든 문자열을 생성한 후, 사전순으로 정렬된 문자열만 출력](https://github.com/kioku714/algorithm/blob/master/src/CodingInterview/ExExtra6_11.java)
-<s>O(k2^n+nlogn)</s>
+<s>O(k2^n+nlogn)</s> O(kc^k)
 
 
 ## 12. 두 배열의 교집합 개수 카운트
