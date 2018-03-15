@@ -1,4 +1,4 @@
-# 코딩인터뷰 완전 북석
+# 코딩인터뷰 완전 분석
 
 [6장 big-O 내용 정리](https://github.com/kioku714/algorithm/wiki/6%EC%9E%A5-big-O-%EB%82%B4%EC%9A%A9-%EC%A0%95%EB%A6%AC)
 
