@@ -37,7 +37,7 @@ int mod(int a, int b) {
 ```
 
 ## 4. 자연수 나눗셈
-O(a/b)
+코드대로 따라가다보면 a/b번(count와 같다) 실행되므로 O(a/b)
 ```
 int div(int a, int b) {
     int count = 0;
@@ -70,7 +70,7 @@ int sqrt_helper(int n, int min, int max) {
 ```
 
 ## 6. 자연수 제곱근
-guess * guess == n는 guess == √n이므로 O(√n)
+guess * guess <= n는 guess <= √n이므로 O(√n)
 ```
 int sqrt(int n) {
     for (int guess = 1; guess * guess <= n; guess++) {
