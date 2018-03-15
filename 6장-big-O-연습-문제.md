@@ -11,7 +11,7 @@ int product(int a, int b) {
 ```
 
 ## 2. a^b
-O(ab)라고 생각했지만 **정답은 O(b)**
+<s>O(ab)</s>라고 생각했지만 정답은 O(b)
 ```
 int power(int a, int b) {
     if (b < 0) {
