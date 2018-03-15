@@ -11,7 +11,7 @@ int product(int a, int b) {
 ```
 
 ## 2. a^b
-<s>O(ab)</s> O(b)
+<s>O(ab)</s> power함수 호출이 b번이므로 O(b), a는 상수
 ```
 int power(int a, int b) {
     if (b < 0) {
