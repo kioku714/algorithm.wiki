@@ -73,20 +73,20 @@ int sqrt_helper(int n, int min, int max) {
 O(sqrt(n))
 
 ## 7. 균형 잡히지 않은 이진트리
-`못품`
+<s>못품</s>
 
 ## 8. 이진 탐색 트리가 아닌 이진트리의 검색
-`못품` 
+<s>못품</s> 
 
 ## 9. 배열 크기 확장
-`O(N)`
+<s>O(N)</s>
 
 ## 10. 숫자의 각 자릿수의 합
-`O(N)`
+<s>O(N)</s>
 
 ## 11. [길이가 k인 모든 문자열을 생성한 후, 사전순으로 정렬된 문자열만 출력](https://github.com/kioku714/algorithm/blob/master/src/CodingInterview/ExExtra6_11.java)
-`O(k2^n+nlogn)`
+<s>O(k2^n+nlogn)</s>
 
 
 ## 12. 두 배열의 교집합 개수 카운트
-`못품`
+<s>못품</s> 
