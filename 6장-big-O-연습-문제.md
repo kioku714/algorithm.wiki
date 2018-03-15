@@ -11,7 +11,7 @@ int product(int a, int b) {
 ```
 
 ## 2. a^b
-`O(ab)`라고 생각했지만 정답은 O(b)
+O(ab)라고 생각했지만 정답은 O(b)
 ```
 int power(int a, int b) {
     if (b < 0) {
@@ -38,9 +38,33 @@ int mod(int a, int b) {
 
 ## 4. 자연수 나눗셈
 O(a/b)
+```
+int div(int a, int b) {
+    int count = 0;
+    int sum = b;
+    while (sum <= a) {
+        sum += b;
+        count++;
+    }
+    return count;
+}
+```
 
 ## 5. 자연수 제곱근
 O(logN)
+```
+int sqrt_helper(int n, int min, int max) {         
+    if (max < min) return -1; // 제곱근이 없다           
+    int guess = (min + max) / 2;                   
+    if (guess * guess == n) { // 찾았다               
+        return guess;                              
+    } else if (guess * guess < n) {                
+        return sqrt_helper(n, guess + 1, max);     
+    } else {                                       
+        return sqrt_helper(n, min, guess -1);      
+    }          
+}
+```
 
 ## 6. 자연수 제곱근
 O(sqrt(n))
