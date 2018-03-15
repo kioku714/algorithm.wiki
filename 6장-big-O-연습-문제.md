@@ -11,7 +11,7 @@ int product(int a, int b) {
 ```
 
 ## 2. a^b
-`O(ab)` 답은 O(b)
+`O(ab)`라고 생각했지만 정답은 O(b)
 ```
 int power(int a, int b) {
     if (b < 0) {
@@ -26,6 +26,15 @@ int power(int a, int b) {
 
 ## 3. a%b
 O(1)
+```
+int mod(int a, int b) {
+    if (b <= 0) {
+        return -1;
+    }
+    int div = a / b;
+    return  a - div * b;
+}
+```
 
 ## 4. 자연수 나눗셈
 O(a/b)
