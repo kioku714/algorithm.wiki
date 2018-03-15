@@ -70,7 +70,7 @@ int sqrt_helper(int n, int min, int max) {
 ```
 
 ## 6. 자연수 제곱근
-O(sqrt(n))
+O(√n)
 ```
 int sqrt(int n) {
     for (int guess = 1; guess * guess <= n; guess++) {
@@ -97,10 +97,22 @@ n개의 노드가 있을 때 최악의 경우 한 쪽 방향으로만 연결될 
 > 이진트리: 모든 노드가 최대 두 개의 자식 노드를 가지는 트리 자료 구조
 
 ## 9. 배열 크기 확장
-<s>O(N)</s>
+<s>O(n)</s> O(n^2)
+```
+```
 
 ## 10. 숫자의 각 자릿수의 합
-<s>O(N)</s>
+<s>O(n)</s> O(logn)
+```
+int sumDigits(int n) {
+    int sum = 0;
+    while (n > 0) {
+        sum += n % 10;
+        n /= 10;
+    }
+    return sum;
+}
+```
 
 ## 11. [길이가 k인 모든 문자열을 생성한 후, 사전순으로 정렬된 문자열만 출력](https://github.com/kioku714/algorithm/blob/master/src/CodingInterview/ExExtra6_11.java)
 <s>O(k2^n+nlogn)</s>
