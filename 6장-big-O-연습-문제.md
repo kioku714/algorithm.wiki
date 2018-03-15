@@ -11,7 +11,18 @@ int product(int a, int b) {
 ```
 
 ## 2. a^b
-`O(ab)`
+`O(ab)` 답은 O(b)
+```
+int power(int a, int b) {
+    if (b < 0) {
+        return 0;
+    } else if (b == 0) {
+        return 1;
+    } else {
+        return a * power(a, b - 1);
+    }
+}
+```
 
 ## 3. a%b
 O(1)
