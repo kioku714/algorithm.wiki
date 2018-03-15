@@ -119,4 +119,4 @@ int sumDigits(int n) {
 
 
 ## 12. 두 배열의 교집합 개수 카운트
-<s>GG</s> 
+O(blogb + alogb)
