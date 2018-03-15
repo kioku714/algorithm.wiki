@@ -53,6 +53,9 @@ int div(int a, int b) {
 ## 5. 자연수 제곱근
 O(logN)
 ```
+int sqrt(int n) {
+    return sqrt_helper(n, 1, n);
+}
 int sqrt_helper(int n, int min, int max) {         
     if (max < min) return -1; // 제곱근이 없다           
     int guess = (min + max) / 2;                   
