@@ -1,5 +1,14 @@
 ## 1. a와 b의 곱
 O(b)
+```
+int product(int a, int b) {
+    int sum = 0;
+    for (int i = 0; i < b; i++) {
+        sum += a;
+    }
+    return sum;
+}
+```
 
 ## 2. a^b
 `O(ab)`
