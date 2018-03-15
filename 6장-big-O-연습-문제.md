@@ -1,5 +1,5 @@
 ## 1. a와 b의 곱
-O(b)
+반복문을 b번 실행하므로 O(b)
 ```
 int product(int a, int b) {
     int sum = 0;
@@ -25,7 +25,7 @@ int power(int a, int b) {
 ```
 
 ## 3. a%b
-O(1)
+한번만 실행하므로 O(1)
 ```
 int mod(int a, int b) {
     if (b <= 0) {
@@ -70,7 +70,7 @@ int sqrt_helper(int n, int min, int max) {
 ```
 
 ## 6. 자연수 제곱근
-O(√n)
+guess * guess == n는 guess == √n이므로 O(√n)
 ```
 int sqrt(int n) {
     for (int guess = 1; guess * guess <= n; guess++) {
