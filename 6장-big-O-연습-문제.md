@@ -27,7 +27,8 @@ O(N)
 ## 10. 
 O(N)
 
-## 11. 
+## 11. [1 이상 n 이하에서 모든 2의 승수 구하기](https://github.com/kioku714/algorithm/blob/master/src/CodingInterview/ExExtra6_11.java)
 O(k2^n+nlogn)
+
 
 ## 12. 
