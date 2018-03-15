@@ -71,6 +71,16 @@ int sqrt_helper(int n, int min, int max) {
 
 ## 6. 자연수 제곱근
 O(sqrt(n))
+```
+int sqrt(int n) {
+    for (int guess = 1; guess * guess <= n; guess++) {
+        if (guess * guess == n) {
+            return guess;
+        }
+    }
+    return -1;
+}
+```
 
 ## 7. 균형 잡히지 않은 이진 탐색 트리에서 원소 검색 (최악의 경우)
 n개의 노드가 있을 때 최악의 경우 한 쪽 방향으로만 연결될 수 있으므로 O(n)
