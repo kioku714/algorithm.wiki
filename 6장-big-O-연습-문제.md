@@ -57,8 +57,8 @@ n을 1/2^n씩 줄여가므로 O(logN)
 
 ```
 else if (guess * guess < n) {                
-        return sqrt_helper(n, guess + 1, max);     
-    }
+    return sqrt_helper(n, guess + 1, max);     
+}
 ```
 
 n의 제곱근을 x라고 한다면 n = r^2
