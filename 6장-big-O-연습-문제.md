@@ -11,7 +11,7 @@ int product(int a, int b) {
 ```
 
 ## 2. a^b
-<s>O(ab)</s> 재귀함수는 O(분기)
+<s>O(ab)</s> 재귀함수 power가 b번 호출되므로 O(b), a는 호출 횟수에 영향을 주지 않음.
 ```
 int power(int a, int b) {
     if (b < 0) {
@@ -25,7 +25,7 @@ int power(int a, int b) {
 ```
 
 ## 3. a%b
-O(1)
+O(1) 입력값과는 상관없이 항상 일정한 시간이 걸림.
 ```
 int mod(int a, int b) {
     if (b <= 0) {
@@ -37,7 +37,7 @@ int mod(int a, int b) {
 ```
 
 ## 4. 자연수 나눗셈
-코드대로 따라가다보면 a/b번(count와 같다) 실행되므로 O(a/b)
+반복문이 a/b만큼 실행되므로 O(a/b). a/b는 count와 동일함.
 ```
 int div(int a, int b) {
     int count = 0;
@@ -50,8 +50,23 @@ int div(int a, int b) {
 }
 ```
 
-## 5. 자연수 제곱근
-O(logN)
+## 5. 자연수 제곱근 구하기
+n을 1/2^n씩 줄여가므로 O(logN) 
+
+<img src="http://postfiles12.naver.net/MjAxODAzMTdfMiAg/MDAxNTIxMjIyNDYwNzY0.nDQSq-AWQBpg5lCTwSnSKtkXtQsGrdarw9i6T1OI-jcg.r88NkqjibCA9gNXc9edrwbdzOoPAETFn1taLbmvsBkcg.PNG.kioku714/%EC%8A%A4%ED%81%AC%EB%A6%B0%EC%83%B7_2018-03-17_%EC%98%A4%EC%A0%84_2.46.15.png?type=w2" width="400px">
+
+```
+else if (guess * guess < n) {                
+        return sqrt_helper(n, guess + 1, max);     
+    }
+```
+
+n의 제곱근을 x라고 한다면 n = r^2
+
+guess^2 < x^2 → guess < x
+
+guess는 구하려는 제곱근 x보다 작으므로 guess + 1 이상 max 이하에서 재탐색
+
 ```
 int sqrt(int n) {
     return sqrt_helper(n, 1, n);
@@ -69,7 +84,7 @@ int sqrt_helper(int n, int min, int max) {
 }
 ```
 
-## 6. 자연수 제곱근
+## 6. 자연수 제곱근 구하기
 guess * guess <= n는 guess <= √n이므로 O(√n)
 ```
 int sqrt(int n) {
