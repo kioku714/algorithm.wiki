@@ -25,7 +25,7 @@ int power(int a, int b) {
 ```
 
 ## 3. a%b
-한번만 실행하므로 O(1)
+O(1)
 ```
 int mod(int a, int b) {
     if (b <= 0) {
