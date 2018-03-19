@@ -1,5 +1,4 @@
 ## 1. a와 b의 곱
-반복문을 b번 실행하므로 O(b)
 ```
 int product(int a, int b) {
     int sum = 0;
@@ -9,9 +8,9 @@ int product(int a, int b) {
     return sum;
 }
 ```
+반복문을 b번 실행하므로 O(b)
 
 ## 2. a^b
-<s>O(ab)</s> 재귀함수 power가 b번 호출되므로 O(b), a는 호출 횟수에 영향을 주지 않음.
 ```
 int power(int a, int b) {
     if (b < 0) {
@@ -23,9 +22,9 @@ int power(int a, int b) {
     }
 }
 ```
+<s>O(ab)</s> 재귀함수 power가 b번 호출되므로 O(b), a는 호출 횟수에 영향을 주지 않음.
 
 ## 3. a%b
-O(1) 입력값과는 상관없이 항상 일정한 시간이 걸림.
 ```
 int mod(int a, int b) {
     if (b <= 0) {
@@ -35,9 +34,9 @@ int mod(int a, int b) {
     return  a - div * b;
 }
 ```
+O(1) 입력값과는 상관없이 항상 일정한 시간이 걸림.
 
 ## 4. 자연수 나눗셈
-반복문이 a/b만큼 실행되므로 O(a/b). a/b는 count와 동일함.
 ```
 int div(int a, int b) {
     int count = 0;
@@ -49,24 +48,9 @@ int div(int a, int b) {
     return count;
 }
 ```
+반복문이 a/b만큼 실행되므로 O(a/b). a/b는 count와 동일함.
 
 ## 5. 자연수 제곱근 구하기
-n을 1/2^n씩 줄여가므로 O(logN) 
-
-<img src="http://postfiles12.naver.net/MjAxODAzMTdfMiAg/MDAxNTIxMjIyNDYwNzY0.nDQSq-AWQBpg5lCTwSnSKtkXtQsGrdarw9i6T1OI-jcg.r88NkqjibCA9gNXc9edrwbdzOoPAETFn1taLbmvsBkcg.PNG.kioku714/%EC%8A%A4%ED%81%AC%EB%A6%B0%EC%83%B7_2018-03-17_%EC%98%A4%EC%A0%84_2.46.15.png?type=w2" width="400px">
-
-```
-else if (guess * guess < n) {                
-    return sqrt_helper(n, guess + 1, max);     
-}
-```
-
-n의 제곱근을 x라고 한다면 n = r^2
-
-guess^2 < x^2 → guess < x
-
-guess는 구하려는 제곱근 x보다 작으므로 guess + 1 이상 max 이하에서 재탐색
-
 ```
 int sqrt(int n) {
     return sqrt_helper(n, 1, n);
@@ -84,8 +68,21 @@ int sqrt_helper(int n, int min, int max) {
 }
 ```
 
+n을 1/2^n씩 줄여가므로 O(logN) 
+
+<img src="http://postfiles12.naver.net/MjAxODAzMTdfMiAg/MDAxNTIxMjIyNDYwNzY0.nDQSq-AWQBpg5lCTwSnSKtkXtQsGrdarw9i6T1OI-jcg.r88NkqjibCA9gNXc9edrwbdzOoPAETFn1taLbmvsBkcg.PNG.kioku714/%EC%8A%A4%ED%81%AC%EB%A6%B0%EC%83%B7_2018-03-17_%EC%98%A4%EC%A0%84_2.46.15.png?type=w2" width="400px">
+
+```
+else if (guess * guess < n) {                
+    return sqrt_helper(n, guess + 1, max);     
+}
+```
+
+n의 제곱근을 x라고 한다면 n = r^2    
+guess^2 < x^2 → guess < x    
+guess는 구하려는 제곱근 x보다 작으므로 guess + 1 이상 max 이하에서 재탐색
+
 ## 6. 자연수 제곱근 구하기
-guess * guess <= n는 guess <= √n이므로 O(√n)
 ```
 int sqrt(int n) {
     for (int guess = 1; guess * guess <= n; guess++) {
@@ -96,6 +93,7 @@ int sqrt(int n) {
     return -1;
 }
 ```
+guess * guess <= n는 guess <= √n이므로 O(√n)
 
 ## 7. 균형 잡히지 않은 이진 탐색 트리에서 원소 검색 (최악의 경우)
 n개의 노드가 있을 때 최악의 경우 한 쪽 방향으로만 연결될 수 있으므로 O(n)
@@ -112,7 +110,6 @@ n개의 노드가 있을 때 최악의 경우 한 쪽 방향으로만 연결될 
 > 이진 트리 - 모든 노드가 최대 두 개의 자식 노드를 가지는 트리 자료 구조
 
 ## 9. 배열 크기 확장
-<s>O(n)</s> copyArray 실행하면서 appendToNew를 실행하므로 O(n^2)
 ```
 int[] copyArray(int[] array) {
     int[] copy = new int[0];
@@ -130,9 +127,9 @@ int[] appendToNew(int[] array, int value) {
     return bigger;
 }
 ```
+<s>O(n)</s> copyArray 실행하면서 appendToNew를 실행하므로 O(n^2)
 
 ## 10. 숫자의 각 자릿수의 합
-<s>O(n)</s> O(logn)
 ```
 int sumDigits(int n) {
     int sum = 0;
@@ -143,6 +140,7 @@ int sumDigits(int n) {
     return sum;
 }
 ```
+<s>O(n)</s> O(logn)
 
 ## 11. [길이가 k인 모든 문자열을 생성한 후, 사전순으로 정렬된 문자열만 출력](https://github.com/kioku714/algorithm/blob/master/src/CodingInterview/ExExtra6_11.java)
 <s>O(k2^n+nlogn)</s> O(kc^k)
